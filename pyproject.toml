@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crypto-price-terminal"
+version = "0.1.0"
+description = "Tiny terminal helper for checking cryptocurrency prices."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Luke" }]
+dependencies = []
+
+[project.scripts]
+crypto-price-terminal = "crypto_price_terminal.cli:main"
+
