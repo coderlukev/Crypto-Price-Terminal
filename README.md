@@ -9,6 +9,22 @@ The idea is:
 
 This is not meant to be production ready or investment advice. It is just a playground for tinkering with HTTP APIs, basic CLI ergonomics, and a bit of formatting.
 
+## Usage
+
+Once installed in a virtual environment you can run:
+
+```bash
+crypto-price-terminal bitcoin --currency usd
+```
+
+Or, to keep watching:
+
+```bash
+crypto-price-terminal bitcoin --currency usd --watch 5
+```
+
+Both commands assume that network access is available and that the remote API is reachable.
+
 ## Rough plan
 
 - Start with a minimal client that fetches prices for a single coin
@@ -18,5 +34,5 @@ This is not meant to be production ready or investment advice. It is just a play
 
 ## Status
 
-Work in progress. The tool is not finished yet.
+Work in progress. The tool is not finished yet. The API surface and options may change.
 
