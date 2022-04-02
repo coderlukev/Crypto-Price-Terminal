@@ -1,8 +1,8 @@
-AGENTS.md
 *.pyc
-.DS_Store
-__pycache__/
-env/
-venv/
+AGENTS.md
 .pytest_cache/
+.DS_Store
+env/
 *.log
+__pycache__/
+venv/
